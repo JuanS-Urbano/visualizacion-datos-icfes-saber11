@@ -1,0 +1,7 @@
+id_area,nombre_area,columna_origen,puntaje_maximo
+1,Lectura crítica,PUNT_LECTURA_CRITICA,100
+2,Matemáticas,PUNT_MATEMATICAS,100
+3,Sociales y ciudadanas,PUNT_SOCIALES_CIUDADANAS,100
+4,Ciencias naturales,PUNT_C_NATURALES,100
+5,Inglés,PUNT_INGLES,100
+6,Global,PUNT_GLOBAL,500

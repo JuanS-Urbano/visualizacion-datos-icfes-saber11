@@ -1,0 +1,34 @@
+cod_depto,nombre_oficial,nombre_icfes,nombre_men,nombre_dane,region
+05,Antioquia,ANTIOQUIA,Antioquia,Antioquia,Central
+08,Atlántico,ATLANTICO,Atlántico,Atlántico,Caribe
+11,Bogotá D.C.,BOGOTÁ,"Bogotá, D.C.",Bogotá D.C.,Bogotá
+13,Bolívar,BOLIVAR,Bolívar,Bolívar,Caribe
+15,Boyacá,BOYACA,Boyacá,Boyacá,Oriental
+17,Caldas,CALDAS,Caldas,Caldas,Central
+18,Caquetá,CAQUETA,Caquetá,Caquetá,Central
+19,Cauca,CAUCA,Cauca,Cauca,Pacífica
+20,Cesar,CESAR,Cesar,Cesar,Caribe
+23,Córdoba,CORDOBA,Córdoba,Córdoba,Caribe
+25,Cundinamarca,CUNDINAMARCA,Cundinamarca,Cundinamarca,Oriental
+27,Chocó,CHOCO,Chocó,Chocó,Pacífica
+41,Huila,HUILA,Huila,Huila,Central
+44,La Guajira,LA GUAJIRA,La Guajira,La Guajira,Caribe
+47,Magdalena,MAGDALENA,Magdalena,Magdalena,Caribe
+50,Meta,META,Meta,Meta,Oriental
+52,Nariño,NARIÑO,Nariño,Nariño,Pacífica
+54,Norte de Santander,NORTE SANTANDER,Norte de Santander,Norte de Santander,Oriental
+63,Quindío,QUINDIO,Quindio,Quindío,Central
+66,Risaralda,RISARALDA,Risaralda,Risaralda,Central
+68,Santander,SANTANDER,Santander,Santander,Oriental
+70,Sucre,SUCRE,Sucre,Sucre,Caribe
+73,Tolima,TOLIMA,Tolima,Tolima,Central
+76,Valle del Cauca,VALLE,Valle del Cauca,Valle del Cauca,Pacífica
+81,Arauca,ARAUCA,Arauca,Arauca,Orinoquía-Amazonía
+85,Casanare,CASANARE,Casanare,Casanare,Orinoquía-Amazonía
+86,Putumayo,PUTUMAYO,Putumayo,Putumayo,Orinoquía-Amazonía
+88,San Andrés,SAN ANDRES,"Archipiélago de San Andrés, Providencia y Santa Catalina",San Andrés,Insular
+91,Amazonas,AMAZONAS,Amazonas,Amazonas,Orinoquía-Amazonía
+94,Guainía,GUAINIA,Guainía,Guainía,Orinoquía-Amazonía
+95,Guaviare,GUAVIARE,Guaviare,Guaviare,Orinoquía-Amazonía
+97,Vaupés,VAUPES,Vaupés,Vaupés,Orinoquía-Amazonía
+99,Vichada,VICHADA,Vichada,Vichada,Orinoquía-Amazonía
