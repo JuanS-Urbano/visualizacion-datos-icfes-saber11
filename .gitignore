@@ -1,0 +1,38 @@
+# --- Datos pesados o con información por estudiante (se descargan o regeneran) ---
+# Microdatos originales del ICFES: ver data/README.md para descargarlos.
+data/raw/Saber_11*.csv
+data/raw/Resultados_*.csv
+
+# Datos intermedios (los genera src/limpieza/).
+data/processed/saber11_*.csv
+
+# Tablas del modelo con una fila por estudiante, colegio u hogar (se regeneran con
+# src/limpieza/06_tablas_modelo.py). Las tablas pequeñas y agregadas sí se incluyen.
+data/processed/modelo/fact_resultado_global.csv
+data/processed/modelo/fact_resultado_area.csv
+data/processed/modelo/dim_colegio.csv
+data/processed/modelo/dim_hogar.csv
+
+# --- Archivos locales que no hacen parte del portafolio ---
+entregas_curso/
+CLAUDE.md
+.claude/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- Sistema y Office ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
